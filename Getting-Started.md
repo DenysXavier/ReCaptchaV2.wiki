@@ -2,6 +2,7 @@
 
 * PHP 5.0.0+
 * cURL 7.10.5+
+* Google ReCaptcha API Key pair (You can get one [here](http://www.google.com/recaptcha/admin).)
 
 ## Installing
 
